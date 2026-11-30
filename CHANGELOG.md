@@ -1,3 +1,7 @@
+# 2.3.0
+* Dropped support for IntelliJ IDEA < 263 to fix deprecations
+* Updated PMD to 7.30.0
+
 # 2.2.3
 * Updated PMD to 7.29.0
 
